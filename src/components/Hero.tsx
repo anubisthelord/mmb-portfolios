@@ -10,7 +10,7 @@ const heroCards = [
   },
   {
     label: "INDUSTRY",
-    title: "Wine Cellar Design",
+    title: "Luxury Wine Storage",
     description: "Custom cellars, wine rooms, walls and cabinets.",
     style: "bg-[#d6f55f] text-[#101629]",
   },
@@ -58,9 +58,7 @@ export default function Hero() {
             </h2>
 
             <p className="mt-7 max-w-[560px] text-base leading-[1.25] text-white">
-              A focused Google Ads strategy combining Search and Performance
-              Max campaigns to increase visibility, attract relevant
-              audiences and drive measurable conversions.
+            A performance-led Google Ads strategy combining Search and Performance Max to capture high-intent demand, expand brand visibility and generate measurable conversions.
             </p>
           </div>
 

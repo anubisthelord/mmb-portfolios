@@ -12,9 +12,7 @@ export default function Overview() {
         </div>
         <div>
           <p className=" leading-[1.65] text-body">
-            Cellar Maison specializes in bespoke wine storage solutions, including custom wine cellars, wine rooms, wine
-            walls, and cabinets. MMB supported the brand&apos;s customer acquisition efforts through Google Ads campaigns
-            across Search and Performance Max.
+          Cellar Maison operates in a specialist luxury market where reaching the right audience is essential. MMB developed a targeted Google Ads strategy using Search and Performance Max to capture relevant demand, expand advertising reach and generate measurable conversion activity.
           </p>
         </div>
       </div>
