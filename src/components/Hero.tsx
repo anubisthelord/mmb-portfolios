@@ -64,55 +64,7 @@ export default function Hero() {
 
           {/* Prominent Circular Brand Seal */}
 
-          <div className="absolute bottom-10 left-8 z-20 h-36 w-36 rotate-[-8deg] rounded-full border border-[#A98A60] bg-[#172B25] text-[#D6C09A] max-sm:bottom-6 max-sm:left-5 max-sm:h-28 max-sm:w-28">
-            <svg viewBox="0 0 200 200" className="h-full w-full" fill="none">
-              <defs>
-                <path id="stampTop" d="M 27,100 A 73,73 0 0,1 173,100" />
-                <path id="stampBottom" d="M 173,100 A 73,73 0 0,1 27,100" />
-              </defs>
-
-              <circle cx="100" cy="100" r="94" stroke="currentColor" strokeWidth="1.2" />
-              <circle cx="100" cy="100" r="86" stroke="currentColor" strokeWidth="0.7" />
-
-              {/* Top curved text */}
-              <text fill="currentColor" fontSize="9" fontWeight="600" letterSpacing="2">
-                <textPath href="#stampTop" startOffset="50%" textAnchor="middle">
-                  AUTHENTIC • BESPOKE
-                </textPath>
-              </text>
-
-              {/* Centered logo and brand content */}
-              <g transform="translate(100 91)">
-                <g transform="translate(-39 -29) scale(0.28)">
-                  <path
-                    d="M68 130 C30 130 10 105 10 70 C10 32 35 8 68 8 C101 8 126 32 126 70 L126 130 M126 70 C126 32 151 8 184 8 C217 8 242 32 242 70 L242 130"
-                    stroke="currentColor"
-                    strokeWidth="8"
-                    strokeLinecap="round"
-                  />
-                </g>
-
-                <text
-                  x="0"
-                  y="23"
-                  textAnchor="middle"
-                  fill="currentColor"
-                  fontSize="12"
-                  fontWeight="700"
-                  letterSpacing="1.1"
-                >
-                  CELLAR MAISON
-                </text>
-              </g>
-
-              {/* Bottom curved text */}
-              <text fill="currentColor" fontSize="11" fontWeight="600" letterSpacing="1.4">
-                <textPath href="#stampBottom" startOffset="50%" textAnchor="middle">
-                  WINE CELLAR DESIGN • EST.
-                </textPath>
-              </text>
-            </svg>
-          </div>
+        
 
           {/* Decorative Grape Motif */}
           <div className="absolute bottom-12 left-52 z-10 flex h-24 w-24 items-center justify-center max-sm:hidden">
@@ -128,15 +80,7 @@ export default function Hero() {
           </div>
 
           {/* Oversized Side Typography */}
-          <div className="absolute bottom-8 right-16 z-10 max-sm:right-12">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-white/80">
-              Bespoke Collection
-            </span>
-            <p className="mt-1 text-right text-2xl font-semibold uppercase tracking-[-0.06em] text-white">
-              01 / 01
-            </p>
-          </div>
-
+        
           {/* Vertical Brand Badge */}
           <div className="absolute right-4 top-1/2 z-20 origin-right -translate-y-1/2 rotate-90 rounded border border-[#101629]/10 bg-[#d6f55f] px-3 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#101629]">
             Cellar Maison
