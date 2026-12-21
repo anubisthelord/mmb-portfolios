@@ -1,5 +1,4 @@
 
-import Eyebrow from "./Eyebrow";
 
 const metrics = [
   { value: "16,006+", label: "Advertising impressions", lime: true },
@@ -203,17 +202,17 @@ export default function Results() {
       {/* Section heading */}
       <div className="mb-[34px] grid grid-cols-2 items-end gap-10 max-lg:grid-cols-1">
         <div>
-          <Eyebrow tone="lime">The results</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic"> The results</span>
 
           <h2
             id="results-title"
             className="mt-3.5 text-[clamp(28px,3vw,40px)] font-semibold leading-[1.1] tracking-[-0.03em] text-white"
           >
-            Measurable reach, traffic, and conversion activity.
+            Measurable reach, <br /> traffic, and conversion activity.
           </h2>
         </div>
 
-        <p className="max-w-[420px] justify-self-end text-[15px] leading-[1.65] text-[#c9cfe6] max-lg:justify-self-start">
+        <p className="max-w-[520px] justify-self-end  leading-[1.65] text-[#c9cfe6] max-lg:justify-self-start">
           During March 2025, both campaign formats contributed to the overall
           results. Search delivered stronger click engagement, while
           Performance Max contributed additional reach.

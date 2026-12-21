@@ -1,4 +1,3 @@
-import Eyebrow from "./Eyebrow";
 import { IMAGES } from "../constants";
 import { card, imgFill, sectionTitle } from "../ui";
 
@@ -21,9 +20,9 @@ export default function CampaignStructure() {
 
       <div className={`${card} flex flex-col justify-between gap-[30px] p-11 max-md:p-7`}>
         <div>
-          <Eyebrow>Campaign structure</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue font-medium">Campaign structure</span>
           <h2 id="structure-title" className={sectionTitle}>
-            Structured campaigns. Clear performance visibility.
+            Structured campaigns. <br /> Clear performance visibility.
           </h2>
           <p className="mt-3 text-[15px] leading-[1.65] text-body">
             Separate Search and Performance Max campaigns allowed advertising activity to be monitored across different campaign formats.

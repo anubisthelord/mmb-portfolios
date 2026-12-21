@@ -1,5 +1,4 @@
 
-import Eyebrow from "./Eyebrow";
 import {
   card,
   cardTitle,
@@ -48,7 +47,7 @@ export default function Challenge() {
     >
       <div className={`${headRow} mb-7`}>
         <div>
-          <Eyebrow>The challenge</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue">The challenge</span>
           <h2 id="challenge-title" className={sectionTitle}>
             Reaching the right audience in a specialist market.
           </h2>

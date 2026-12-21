@@ -1,4 +1,3 @@
-import Eyebrow from "./Eyebrow";
 import { sectionTitle } from "../ui";
 
 export default function Overview() {
@@ -6,7 +5,7 @@ export default function Overview() {
     <section id="overview" aria-labelledby="overview-title" className="py-[72px]">
       <div className="grid grid-cols-[1.3fr_.7fr] items-end gap-[60px] max-lg:grid-cols-1">
         <div>
-          <Eyebrow>Project overview</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue">Project overview</span>
           <h2 id="overview-title" className={`${sectionTitle} max-w-[560px]`}>
             Driving <span className="text-blue">115 conversions</span> through performance advertising.
           </h2>

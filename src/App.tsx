@@ -26,7 +26,7 @@ export default function App() {
         {/* <Execution /> */}
         <Results />
         <ClientQuote />
-       
+
         <ClosingImage />
       </main>
       <Footer />

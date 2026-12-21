@@ -1,4 +1,3 @@
-import Eyebrow from "./Eyebrow";
 import { card, sectionTitle } from "../ui";
 
 const rows = [
@@ -15,7 +14,7 @@ export default function Execution() {
     <section aria-labelledby="execution-title" className={`${card} mt-3.5 p-10 max-md:p-7`}>
       <div className="mb-[26px] grid grid-cols-2 items-end gap-10 max-lg:grid-cols-1">
         <div>
-          <Eyebrow>What we did</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue">What we did</span>
           <h2 id="execution-title" className={sectionTitle}>
             Campaign implementation and performance monitoring.
           </h2>

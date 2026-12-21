@@ -1,4 +1,3 @@
-import Eyebrow from "./Eyebrow";
 import { card } from "../ui";
 
 const lines = [
@@ -12,7 +11,7 @@ export default function BudgetCard() {
     <section className="pt-3.5">
       <div className={`${card} grid grid-cols-2 items-center gap-[26px] p-[26px] max-md:grid-cols-1`}>
         <div>
-          <Eyebrow>Ad spend, March 2025</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue">Ad spend, March 2025</span>
           <div className="mt-2.5 text-[26px] font-semibold tracking-[-0.03em]">£490.25</div>
           <p className="mt-1.5 text-[15px] leading-[1.65] text-body">Total spend across both campaign formats.</p>
         </div>

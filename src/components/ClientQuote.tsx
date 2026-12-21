@@ -1,5 +1,4 @@
 
-import Eyebrow from "./Eyebrow";
 import { card } from "../ui";
 
 export default function ClientQuote() {
@@ -19,11 +18,11 @@ export default function ClientQuote() {
 
       {/* Right content */}
       <div className="min-w-0">
-      <Eyebrow>
+      <span className="font-['Georgia',serif] text-lg italic text-blue">
   <span className="font-['Georgia',serif] text-lg italic">
     Client feedback
   </span>
-</Eyebrow>
+</span>
 
         <blockquote className="mt-5 w-full text-[clamp(22px,2.3vw,30px)] font-medium leading-[1.4] tracking-[-0.035em] text-ink">
           “MMB helped us reach more potential customers through targeted Google

@@ -1,4 +1,3 @@
-import Eyebrow from "./Eyebrow";
 import { card, headRow, sectionTitle } from "../ui";
 
 const solutions = [
@@ -13,12 +12,12 @@ export default function Strategy() {
     <section id="strategy" aria-labelledby="strategy-title" className="rounded-[26px] bg-tint px-12 py-14 max-md:p-7">
       <div className={`${headRow} mb-9`}>
         <div>
-          <Eyebrow>Our strategy</Eyebrow>
+        <span className="font-['Georgia',serif] text-lg italic text-blue">Our strategy</span>
           <h2 id="strategy-title" className={`${sectionTitle} max-w-[520px]`}>
-            Two campaign formats. <span className="text-blue">One measurable approach.</span>
+            Two campaign formats. <br /> <span className="text-blue">One measurable approach.</span>
           </h2>
         </div>
-        <p className="max-w-[420px] justify-self-end text-[15px] leading-[1.65] text-body max-lg:justify-self-start">
+        <p className="max-w-[420px] justify-self-end  leading-[1.65] text-body max-lg:justify-self-start">
           MMB combined intent-driven Search advertising with broader Performance Max reach, supported by conversion tracking and campaign-level monitoring.
         </p>
       </div>
@@ -35,8 +34,8 @@ export default function Strategy() {
               {item.index}
             </span>
             <div>
-              <h3 className="text-[17px] font-semibold tracking-[-0.02em] text-ink">{item.title}</h3>
-              <p className="mt-1.5 text-[13px] leading-[1.6] text-body">{item.text}</p>
+              <h3 className="text-lg font-semibold tracking-[-0.02em] text-ink">{item.title}</h3>
+              <p className="mt-1.5 text-sm  text-body">{item.text}</p>
             </div>
          
           </article>
