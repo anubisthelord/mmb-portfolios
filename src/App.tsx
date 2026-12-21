@@ -5,7 +5,6 @@ import BudgetCard from "./components/BudgetCard";
 import Challenge from "./components/Challenge";
 import Strategy from "./components/Strategy";
 import CampaignStructure from "./components/CampaignStructure";
-import Execution from "./components/Execution";
 import Results from "./components/Results";
 import ClientQuote from "./components/ClientQuote";
 import Footer from "./components/Footer";

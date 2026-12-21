@@ -4,7 +4,6 @@ import {
   card,
   cardTitle,
   headRow,
-  iconBox,
   sectionTitle,
   statBase,
 } from "../ui";
