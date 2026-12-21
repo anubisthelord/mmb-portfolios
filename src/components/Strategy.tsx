@@ -1,5 +1,10 @@
 
-const solutions = [
+type Solution = {
+  title: string;
+  image: string;
+};
+
+const solutions: Solution[] = [
   {
     title: "Search Advertising",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=85",
@@ -18,7 +23,7 @@ const solutions = [
   },
 ];
 
-function ImageCard({ item }) {
+function ImageCard({ item }: { item: Solution }) {
   return (
     <article className="group relative aspect-[5/3] overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
       <img
@@ -73,7 +78,9 @@ export default function Strategy() {
 
         {/* Second row - content */}
         <div className="flex flex-col justify-center py-6 pr-5">
-         
+          <span className="font-['Georgia',serif] text-lg italic text-[#82951f]">
+            Campaign focus
+          </span>
 
           <h3 className="mt-3.5 text-[clamp(28px,2.8vw,40px)] font-semibold leading-[1.1] tracking-[-0.04em]">
             Turning campaign insights.
@@ -82,6 +89,7 @@ export default function Strategy() {
             </span>
           </h3>
         </div>
+
       </div>
     </section>
   );
