@@ -1,45 +1,87 @@
-import { card, headRow, sectionTitle } from "../ui";
 
 const solutions = [
-  { index: "01", title: "Search advertising", text: "Campaign setup, ad group structuring, search traffic acquisition, and conversion measurement." },
-  { index: "02", title: "Performance Max", text: "Automated campaign deployment, broader reach, traffic acquisition, and conversion measurement." },
-  { index: "03", title: "Performance monitoring", text: "Campaign tracking, ad group analysis, CPC monitoring, and conversion evaluation." },
-  { index: "04", title: "Campaign structuring", text: "Separate Search and Performance Max campaigns, with W Cellar Design and Cellar ad groups." },
+  {
+    title: "Search Advertising",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=85",
+  },
+  {
+    title: "Performance Max",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=85",
+  },
+  {
+    title: "Keyword Targeting",
+    image: "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=900&q=85",
+  },
+  {
+    title: "Campaign Structure",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=85",
+  },
 ];
+
+function ImageCard({ item }) {
+  return (
+    <article className="group relative aspect-[5/3] overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
+      <img
+        src={item.image}
+        alt={item.title}
+        loading="lazy"
+        className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+      />
+
+      <div className="absolute inset-0 bg-gradient-to-t from-[#101629]/85 to-transparent" />
+
+      <h3 className="absolute bottom-4 left-4 right-3 text-lg font-semibold text-white">
+        {item.title}
+      </h3>
+    </article>
+  );
+}
 
 export default function Strategy() {
   return (
-    <section id="strategy" aria-labelledby="strategy-title" className="rounded-[26px] bg-tint px-12 py-14 max-md:p-7">
-      <div className={`${headRow} mb-9`}>
-        <div>
-        <span className="font-['Georgia',serif] text-lg italic text-blue">Our strategy</span>
-          <h2 id="strategy-title" className={`${sectionTitle} max-w-[520px]`}>
-            Two campaign formats. <br /> <span className="text-blue">One measurable approach.</span>
+    <section
+      id="strategy"
+      aria-labelledby="strategy-title"
+      className="mt-3.5 py-24 text-[#101629]"
+    >
+      <div className="grid grid-cols-3 gap-4 max-md:grid-cols-2 max-sm:grid-cols-1">
+
+        {/* First row - content */}
+        <div className="flex flex-col justify-center py-6 pr-5">
+          <span className="font-['Georgia',serif] text-lg italic text-[#82951f]">
+            Our strategy
+          </span>
+
+          <h2
+            id="strategy-title"
+            className="mt-3.5 text-[clamp(28px,2.8vw,40px)] font-semibold leading-[1.1] tracking-[-0.04em]"
+          >
+            Reaching the right audience.
+            <span className="text-blue">
+              {" "}Building visibility through focused advertising.
+            </span>
           </h2>
         </div>
-        <p className="max-w-[420px] justify-self-end  leading-[1.65] text-body max-lg:justify-self-start">
-          MMB combined intent-driven Search advertising with broader Performance Max reach, supported by conversion tracking and campaign-level monitoring.
-        </p>
-      </div>
 
-      <div className="grid grid-cols-4 gap-3.5 max-xl:grid-cols-2 max-md:grid-cols-1">
-        {solutions.map((item, i) => (
-          <article key={item.index} className={`${card} flex  flex-col gap-[18px] p-6`}>
-            <span
-              aria-hidden="true"
-              className={`grid h-[42px] w-[42px] place-items-center rounded-xl text-[15px] font-semibold ${
-                i === 1 ? "bg-lime text-ink" : "bg-tint text-blue"
-              }`}
-            >
-              {item.index}
-            </span>
-            <div>
-              <h3 className="text-lg font-semibold tracking-[-0.02em] text-ink">{item.title}</h3>
-              <p className="mt-1.5 text-sm  text-body">{item.text}</p>
-            </div>
+        {/* First row - images */}
+        <ImageCard item={solutions[0]} />
+        <ImageCard item={solutions[1]} />
+
+        {/* Second row - images */}
+        <ImageCard item={solutions[2]} />
+        <ImageCard item={solutions[3]} />
+
+        {/* Second row - content */}
+        <div className="flex flex-col justify-center py-6 pr-5">
          
-          </article>
-        ))}
+
+          <h3 className="mt-3.5 text-[clamp(28px,2.8vw,40px)] font-semibold leading-[1.1] tracking-[-0.04em]">
+            Turning campaign insights.
+            <span className="text-blue">
+              {" "}Driving engagement through measurable performance.
+            </span>
+          </h3>
+        </div>
       </div>
     </section>
   );

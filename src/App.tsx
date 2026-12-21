@@ -2,9 +2,7 @@ import Hero from "./components/Hero";
 import Overview from "./components/Overview";
 import StatRow from "./components/StatRow";
 import BudgetCard from "./components/BudgetCard";
-import Challenge from "./components/Challenge";
 import Strategy from "./components/Strategy";
-import CampaignStructure from "./components/CampaignStructure";
 import Results from "./components/Results";
 import ClientQuote from "./components/ClientQuote";
 import Footer from "./components/Footer";
@@ -20,9 +18,9 @@ export default function App() {
         </div>
         <StatRow />
         <BudgetCard />
-        <Challenge />
+       
         <Strategy />
-        <CampaignStructure />
+        {/* <CampaignStructure /> */}
         {/* <Execution /> */}
         <Results />
         <ClientQuote />
