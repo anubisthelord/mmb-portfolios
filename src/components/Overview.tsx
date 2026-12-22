@@ -21,7 +21,7 @@ export default function Overview() {
           </div>
 
           {/* Image container */}
-          <div className="relative my-2 min-h-[360px] min-w-0 flex-1 overflow-hidden  lg:min-h-[490px]">
+          <div className="relative  min-h-[360px] min-w-0 flex-1 overflow-hidden  lg:min-h-[490px]">
 
             <img
               src={IMAGES.closing}

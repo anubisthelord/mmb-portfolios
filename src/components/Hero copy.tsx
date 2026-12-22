@@ -32,7 +32,7 @@ export default function Hero() {
             <span className="block text-blue">Driving customer acquisition.</span>
           </h1>
           <p className="max-w-[420px] text-[15px] leading-[1.65] text-body">
-            Driving customer acquisition through verfication targeted Search and Performance Max advertising.
+            Driving customer acquisition through targeted Search and Performance Max advertising.
           </p>
        
         </div>

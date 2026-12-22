@@ -46,35 +46,58 @@ export default function Hero() {
           />
 
           {/* Dark background overlay */}
-          <div className="absolute inset-0 z-[1] bg-black/40" />
+          <div className="absolute inset-0 z-[1] bg-gradient-to-br from-black/80 via-black/60 to-black/20" />
 
           {/* Optional gradient for better text readability */}
 
           {/* Large Editorial Typography */}
           <div className="absolute left-8 top-8 z-10 max-sm:left-5 max-sm:top-5">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.3em] text-white/80">
-              The Art of Wine Storage
-            </span>
+  <div className="z-20 flex items-center gap-0 rounded-md">
+    {/* CM Logo */}
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 180 160"
+      className="h-16 w-16 shrink-0"
+      fill="none"
+    >
+      <g
+        stroke="#D6B56D"
+        strokeWidth="8.5"
+        strokeLinecap="butt"
+        strokeLinejoin="round"
+      >
+        <path d="M70 108 C55.6 108 44 96.4 44 82 C44 67.6 55.6 53 70 53 C84.4 53 95 64.6 95 79 L95 108" />
+        <path d="M95 79 C95 64.6 105.6 53 120 53 C134.4 53 147 67.6 147 82 L147 108" />
+      </g>
+    </svg>
 
-            <h2 className="mt-3 text-[clamp(2.5rem,5vw,5.5rem)] font-semibold uppercase leading-[0.82] tracking-[-0.08em] text-white">
-              Crafted
-              <br />
-              to <span className="text-[#d6f55f]">Preserve.</span>
-            </h2>
+    {/* Brand Name */}
+    <span className="whitespace-nowrap text-lg font-semibold uppercase tracking-[0.12em] text-[#D6B56D]">
+      CELLAR MAISON
+    </span>
+  </div>
 
-            <p className="mt-7 max-w-[560px] text-base leading-[1.25] text-white">
-              A performance-led Google Ads strategy combining Search and Performance Max to capture high-intent demand, expand brand visibility and generate measurable conversions.
-            </p>
-          </div>
+  <h2 className="mt-[-10px] text-6xl font-semibold uppercase leading-[1.15] tracking-[-0.08em] text-white">
+    Bespoke
+    Cellars,
+    <br />
+    Beautifully
+    <span className="pl-2 text-[#d6f55f]">Crafted.</span>
+  </h2>
+
+  <p className="mt-7 max-w-[560px] text-md leading-normal text-white">
+    A performance-led Google Ads strategy combining Search and Performance Max to capture high-intent demand, expand brand visibility and generate measurable conversions.
+  </p>
+</div>
 
           {/* Prominent Circular Brand Seal */}
 
-      
+
 
           {/* Decorative Grape Motif */}
-          <div className="absolute bottom-12 left-52 z-10 flex h-24 w-24 items-center justify-center max-sm:hidden">
-            <div className="grid grid-cols-3 gap-1">
-              {Array.from({ length: 9 }).map((_, i) => (
+          <div className="absolute bottom-8 left-12 z-10 flex h-24 w-24 items-center justify-center max-sm:hidden">
+            <div className="grid grid-cols-4 gap-1">
+              {Array.from({ length: 12 }).map((_, i) => (
                 <span
                   key={i}
                   className="h-5 w-5 rounded-full border border-[#d6f55f]/80 bg-[#d6f55f]/20"
@@ -85,6 +108,7 @@ export default function Hero() {
           </div>
 
           {/* Oversized Side Typography */}
+
 
           {/* Vertical Brand Badge */}
           <div className="absolute right-4 top-1/2 z-20 origin-right -translate-y-1/2 rotate-90 rounded border border-[#101629]/10 bg-[#d6f55f] px-3 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#101629]">
