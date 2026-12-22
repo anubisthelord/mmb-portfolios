@@ -32,20 +32,7 @@ export default function Overview() {
             />
 
             {/* Decorative elements */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute left-5 top-5 z-10 h-14 w-14 rounded-full border border-white/70 bg-[#722F37]/20 backdrop-blur-[2px]"
-            >
-              <div className="absolute inset-2 rounded-full border border-white/50" />
-            </div>
-
-            <span className="pointer-events-none absolute right-[34%] top-[18%] z-10 h-5 w-5 rounded-full border-2 border-white/80 bg-[#722F37]/50" />
-
-            <span className="pointer-events-none absolute bottom-[28%] left-[30%] z-10 h-3 w-3 rounded-full bg-[#722F37]/70 shadow-[0_0_0_5px_rgba(255,255,255,0.25)]" />
-
-            <div className="pointer-events-none absolute bottom-5 right-5 z-10 h-20 w-20 rounded-full border border-white/70">
-              <div className="absolute inset-3 rounded-full border border-white/50" />
-            </div>
+           
 
           </div>
         </div>
