@@ -12,27 +12,28 @@ export default function App() {
   return (
     <>
       <main id="top" className="mx-auto bg-[#Fff] pt-6">
-   <div className="container mx-auto">
-   <Hero />
-        <div className="py-0">
-          <Overview />
-        </div>
-        {/* <StatRow />
+        <div className="container mx-auto">
+          <Hero />
+          <div className="py-0">
+            <Overview />
+          </div>
+          {/* <StatRow />
         <BudgetCard /> */}
-       
-        <Strategy />
-        {/* <CampaignStructure /> */}
-        {/* <Execution /> */}
 
-        <Technology />
-        <Results />
-        <ClientQuote />
+          <Strategy />
+          {/* <CampaignStructure /> */}
+          {/* <Execution /> */}
 
-        <ClosingImage />
+          <Technology />
+          <Results />
+          <ClientQuote />
+
+          <ClosingImage />
+
+        </div>
         <Footer />
-   </div>
       </main>
-    
+
     </>
   );
 }
