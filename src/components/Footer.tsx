@@ -23,7 +23,7 @@ export default function Footer() {
         CELLAR MAISON
       </h2>
 
-      <div className="relative h-[100px] w-full overflow-hidden">
+      <div className="relative h-[100px] w-full ">
         {balls.map((ball, index) => (
           <div
             key={index}
