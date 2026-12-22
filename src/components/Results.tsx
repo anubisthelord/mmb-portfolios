@@ -1,5 +1,3 @@
-
-
 const metrics = [
   { value: "16,006+", label: "Advertising impressions", lime: true },
   { value: "738", label: "Clicks generated", lime: false },
@@ -39,7 +37,8 @@ interface DataTableProps {
   highlightLastColumn?: boolean;
 }
 
-
+const diamondCut =
+  "[clip-path:polygon(0_0,calc(100%-24px)_0,100%_24px,100%_100%,14px_100%,0_calc(100%-14px))]";
 
 function PerformanceTable({
   headers,
@@ -60,9 +59,7 @@ function PerformanceTable({
   ];
 
   return (
-    <div className="w-full overflow-hidden rounded-xl border border-[#dce6f3] bg-white shadow-[0_4px_16px_rgba(37,99,235,0.04)]">
-      
-
+    <div className={`w-full overflow-hidden border border-[#dce6f3] bg-white shadow-[0_4px_16px_rgba(37,99,235,0.04)] `}>
       <div className="w-full overflow-x-auto">
         <table className="w-full min-w-[500px] border-collapse text-left tabular-nums">
           <thead>
@@ -70,14 +67,11 @@ function PerformanceTable({
               {headers.map((header, index) => (
                 <th
                   key={header}
-                  className={`border-b border-[#e9eef6] px-4 py-2.5 text-sm font-semibold  text-[#8291a8] ${
-                    index === 0 ? "text-left" : "text-right"
-                  } ${
-                    highlightLastColumn &&
-                    index === headers.length - 1
+                  className={`border-b border-[#e9eef6] px-4 py-2.5 text-sm font-semibold text-[#8291a8] ${index === 0 ? "text-left" : "text-right"
+                    } ${highlightLastColumn && index === headers.length - 1
                       ? "bg-[#edf4ff] text-[#2563eb]"
                       : ""
-                  }`}
+                    }`}
                 >
                   {header}
                 </th>
@@ -114,12 +108,15 @@ function PerformanceTable({
                         )}
                         {icon === "shopping-cart" && (
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3.5 w-3.5">
-                            <circle cx="9" cy="21" r="1" /><circle cx="20" cy="21" r="1" /><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                            <circle cx="9" cy="21" r="1" />
+                            <circle cx="20" cy="21" r="1" />
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
                           </svg>
                         )}
                         {icon === "wallet" && (
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3.5 w-3.5">
-                            <rect x="2" y="5" width="20" height="15" rx="2" /><path d="M2 9h20M16 14h.01" />
+                            <rect x="2" y="5" width="20" height="15" rx="2" />
+                            <path d="M2 9h20M16 14h.01" />
                           </svg>
                         )}
                         {icon === "trending-up" && (
@@ -129,17 +126,21 @@ function PerformanceTable({
                         )}
                         {icon === "target" && (
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3.5 w-3.5">
-                            <circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" />
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="6" />
+                            <circle cx="12" cy="12" r="2" />
                           </svg>
                         )}
                         {icon === "globe" && (
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3.5 w-3.5">
-                            <circle cx="12" cy="12" r="10" /><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z" />
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z" />
                           </svg>
                         )}
                         {icon === "eye" && (
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-3.5 w-3.5">
-                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" />
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                            <circle cx="12" cy="12" r="3" />
                           </svg>
                         )}
                         {icon === "zap" && (
@@ -165,15 +166,13 @@ function PerformanceTable({
                     return (
                       <td
                         key={`${row.label}-${cellIndex}`}
-                        className={`whitespace-nowrap px-4 py- text-sm text-right ${
-                          isTotal
-                            ? "bg-[#f1f6ff] text-[#2563c5] group-hover:bg-[#e9f1ff]"
-                            : "text-[#68778d]"
-                        } ${
-                          isEmphasized
+                        className={`whitespace-nowrap px-4 py-2.5 text-sm text-right ${isTotal
+                          ? "bg-[#f1f6ff] text-[#2563c5] group-hover:bg-[#e9f1ff]"
+                          : "text-[#68778d]"
+                          } ${isEmphasized
                             ? "font-semibold text-[#243d65]"
                             : "font-normal"
-                        }`}
+                          }`}
                       >
                         {cell}
                       </td>
@@ -185,154 +184,158 @@ function PerformanceTable({
           </tbody>
         </table>
       </div>
-
-   
     </div>
   );
 }
 
-
 export default function Results() {
   return (
+
+
     <section
       id="results"
       aria-labelledby="results-title"
-      className="mt-3.5 rounded-2xl bg-navy p-8 text-white "
+     
     >
-      {/* Section heading */}
-      <div className="mb-[34px] grid grid-cols-2 items-end gap-10 max-lg:grid-cols-1">
-        <div>
-        <span className="font-['Georgia',serif] text-lg italic"> The results</span>
 
-          <h2
-            id="results-title"
-            className="mt-3.5 text-[clamp(28px,3vw,40px)] font-semibold leading-[1.1] tracking-[-0.03em] text-white"
-          >
-            Measurable reach, <br /> traffic, and conversion activity.
-          </h2>
+      <div className="relative z-10 flex justify-start">
+        <div className="flex w-fit items-center justify-center bg-[#101629] px-6 pr-16 pt-3 pl-12 [clip-path:polygon(12px_0,calc(100%-32px)_0,100%_100%,0_100%,0_12px)]">
+          <span className=" whitespace-nowrap text-2xl font-semibold uppercase tracking-tight text-gray-400">
+          THE CAMPAIGN RESULTS
+          </span>
         </div>
-
-        <p className="max-w-[520px] justify-self-end  leading-[1.65] text-[#c9cfe6] max-lg:justify-self-start">
-          During March 2025, both campaign formats contributed to the overall
-          results. Search delivered stronger click engagement, while
-          Performance Max contributed additional reach.
-        </p>
       </div>
 
-      {/* Key metrics */}
-      <div className="grid grid-cols-6 gap-3.5 max-lg:grid-cols-2 ">
-        {metrics.map((metric) => (
-          <div
-            key={metric.label}
-            className={`rounded-lg border px-2.5 py-4 ${
-              metric.lime
+      <section className={` bg-navy p-5 text-white `}>
+        {/* Section heading */}
+        <div className="mb-[34px] grid grid-cols-2 items-end gap-10 max-lg:grid-cols-1">
+          <div>
+
+            <h2
+              id="results-title"
+              className="mt-3.5 text-[clamp(28px,3vw,40px)] font-semibold leading-[1.1] tracking-[-0.03em] text-white"
+            >
+              Measurable reach, <br /> traffic, and conversion activity.
+            </h2>
+          </div>
+
+          <p className="max-w-[520px] justify-self-end leading-[1.65] text-[#c9cfe6] max-lg:justify-self-start">
+            During March 2025, both campaign formats contributed to the overall
+            results. Search delivered stronger click engagement, while
+            Performance Max contributed additional reach.
+          </p>
+        </div>
+
+        {/* Key metrics */}
+        <div className="grid grid-cols-6 gap-3.5 max-lg:grid-cols-2">
+          {metrics.map((metric) => (
+            <div
+              key={metric.label}
+              className={`border px-2.5 py-4 [clip-path:polygon(0_0,calc(100%-24px)_0,100%_24px,100%_100%,14px_100%,0_calc(100%-14px))] ${metric.lime
                 ? "border-lime bg-lime text-ink"
                 : "border-navyline bg-navy2 text-white"
-            }`}
-          >
-            <strong className="block text-[clamp(30px,3.2vw,42px)] font-semibold leading-none tracking-[-0.04em]">
-              {metric.value}
+                }`}
+            >
+              <strong className="block text-[clamp(30px,3.2vw,42px)] font-semibold leading-none tracking-[-0.04em]">
+                {metric.value}
+              </strong>
+
+              <span
+                className={`mt-2.5 block text-sm ${metric.lime ? "text-ink" : "text-[#c9cfe6]"
+                  }`}
+              >
+                {metric.label}
+              </span>
+            </div>
+          ))}
+        </div>
+
+        {/* Performance tables */}
+        <div className="mt-3.5 grid grid-cols-2 items-start gap-3.5 max-lg:grid-cols-1">
+          {/* Campaign performance */}
+          <div className={`overflow-hidden border border-[#e5e8ef] bg-white text-ink shadow-sm ${diamondCut}`}>
+            <div className="flex items-center justify-between gap-3 border-b border-[#e9ebf1] px-5 py-2">
+              <div>
+                <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
+                  Campaign breakdown
+                </span>
+
+                <strong className="text-base font-semibold text-[#252c50]">
+                  Campaign performance
+                </strong>
+              </div>
+
+              <span className="whitespace-nowrap bg-[#f1f3f7] px-3 py-2 text-[11px] font-semibold text-[#687087]">
+                1–31 March 2025
+              </span>
+            </div>
+
+            <PerformanceTable
+              headers={["Metric", "Search", "Performance Max", "Total"]}
+              rows={campaignRows}
+              highlightLastColumn
+            />
+          </div>
+
+          {/* Ad group performance */}
+          <div className={`overflow-hidden border border-[#e5e8ef] bg-white text-ink shadow-sm  ${diamondCut} `}>
+            <div className="flex items-center justify-between gap-3 border-b border-[#e9ebf1] px-5 py-2">
+              <div>
+                <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
+                  Search breakdown
+                </span>
+
+                <strong className="text-base font-semibold text-[#252c50]">
+                  Ad group performance
+                </strong>
+              </div>
+
+              <span className="whitespace-nowrap bg-[#f1f3f7] px-3 py-2 text-[11px] font-semibold text-[#687087]">
+                Search campaign
+              </span>
+            </div>
+
+            <PerformanceTable
+              headers={["Metric", "W Cellar Design", "Cellar"]}
+              rows={adGroupRows}
+            />
+          </div>
+        </div>
+
+        {/* Performance insights */}
+        <div className="mt-3.5 grid grid-cols-2 gap-3.5 max-lg:grid-cols-1">
+          <article className={`bg-lime p-[26px] text-ink  ${diamondCut}`}>
+            <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
+              7.87%
             </strong>
 
-            <span
-              className={`mt-2.5 block text-sm ${
-                metric.lime ? "text-ink" : "text-[#c9cfe6]"
-              }`}
-            >
-              {metric.label}
-            </span>
-          </div>
-        ))}
-      </div>
+            <h4 className="mb-1.5 text-[15px] font-semibold">
+              Search engagement
+            </h4>
 
-      {/* Performance tables */}
-      <div className="mt-3.5 grid grid-cols-2 items-start gap-3.5 max-lg:grid-cols-1">
-        {/* Campaign performance */}
-        <div className="overflow-hidden rounded-lg border border-[#e5e8ef] bg-white text-ink shadow-sm">
-          <div className="flex items-center justify-between gap-3 border-b border-[#e9ebf1] px-5 py-2">
-            <div>
-              <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
-                Campaign breakdown
-              </span>
+            <p className="text-sm leading-[1.65] text-body">
+              The Search campaign delivered a 7.87% CTR and generated 65
+              conversions from 387 clicks.
+            </p>
+          </article>
 
-              <strong className="text-base font-semibold text-[#252c50]">
-                Campaign performance
-              </strong>
-            </div>
+          <article className={`bg-white p-[26px] text-ink ${diamondCut}`}>
+            <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
+              11,088
+            </strong>
 
-            <span className="whitespace-nowrap rounded-md bg-[#f1f3f7] px-3 py-2 text-[11px] font-semibold text-[#687087]">
-              1–31 March 2025
-            </span>
-          </div>
+            <h4 className="mb-1.5 text-[15px] font-semibold">
+              Broader campaign reach
+            </h4>
 
-          <PerformanceTable
-            headers={["Metric", "Search", "Performance Max", "Total"]}
-            rows={campaignRows}
-            highlightLastColumn
-          />
-
-        
+            <p className="text-sm leading-[1.65] text-body">
+              Performance Max contributed 11,088 impressions and 50 additional
+              conversions.
+            </p>
+          </article>
         </div>
+      </section>
 
-        {/* Ad group performance */}
-        <div className="overflow-hidden rounded-lg border border-[#e5e8ef] bg-white text-ink shadow-sm">
-          <div className="flex items-center justify-between gap-3 border-b border-[#e9ebf1] px-5 py-2">
-            <div>
-              <span className="mb-1 block text-[10px] font-bold uppercase tracking-[0.12em] text-muted">
-                Search breakdown
-              </span>
-
-              <strong className="text-base font-semibold text-[#252c50]">
-                Ad group performance
-              </strong>
-            </div>
-
-            <span className="whitespace-nowrap rounded-md bg-[#f1f3f7] px-3 py-2 text-[11px] font-semibold text-[#687087]">
-              Search campaign
-            </span>
-          </div>
-
-          <PerformanceTable
-            headers={["Metric", "W Cellar Design", "Cellar"]}
-            rows={adGroupRows}
-          />
-
-        
-        </div>
-      </div>
-
-      {/* Performance insights */}
-      <div className="mt-3.5 grid grid-cols-2 gap-3.5 max-lg:grid-cols-1">
-        <article className="rounded-2xl bg-lime p-[26px] text-ink">
-          <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
-            7.87%
-          </strong>
-
-          <h4 className="mb-1.5 text-[15px] font-semibold">
-            Search engagement
-          </h4>
-
-          <p className="text-sm leading-[1.65] text-body">
-            The Search campaign delivered a 7.87% CTR and generated 65
-            conversions from 387 clicks.
-          </p>
-        </article>
-
-        <article className="rounded-2xl bg-white p-[26px] text-ink">
-          <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
-            11,088
-          </strong>
-
-          <h4 className="mb-1.5 text-[15px] font-semibold">
-            Broader campaign reach
-          </h4>
-
-          <p className="text-sm leading-[1.65] text-body">
-            Performance Max contributed 11,088 impressions and 50 additional
-            conversions.
-          </p>
-        </article>
-      </div>
     </section>
   );
 }

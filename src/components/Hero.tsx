@@ -40,10 +40,15 @@ export default function Hero() {
         <div className="relative col-span-12 h-[75vh] min-h-[500px] max-h-[850px] overflow-hidden rounded-2xl max-lg:col-span-7 max-md:col-span-1 max-md:h-[55vh] max-md:min-h-[360px]">
 
           <img
-            src={IMAGES.hero}
+            src={IMAGES.detail}
             alt="Luxury bespoke wine cellar interior"
             className="absolute inset-0 h-full w-full object-cover object-center"
           />
+
+          {/* Dark background overlay */}
+          <div className="absolute inset-0 z-[1] bg-black/40" />
+
+          {/* Optional gradient for better text readability */}
 
           {/* Large Editorial Typography */}
           <div className="absolute left-8 top-8 z-10 max-sm:left-5 max-sm:top-5">
@@ -64,55 +69,7 @@ export default function Hero() {
 
           {/* Prominent Circular Brand Seal */}
 
-          <div className="absolute bottom-10 left-8 z-20 h-36 w-36 rotate-[-8deg] rounded-full border border-[#A98A60] bg-[#172B25] text-[#D6C09A] max-sm:bottom-6 max-sm:left-5 max-sm:h-28 max-sm:w-28">
-            <svg viewBox="0 0 200 200" className="h-full w-full" fill="none">
-              <defs>
-                <path id="stampTop" d="M 27,100 A 73,73 0 0,1 173,100" />
-                <path id="stampBottom" d="M 173,100 A 73,73 0 0,1 27,100" />
-              </defs>
-
-              <circle cx="100" cy="100" r="94" stroke="currentColor" strokeWidth="1.2" />
-              <circle cx="100" cy="100" r="86" stroke="currentColor" strokeWidth="0.7" />
-
-              {/* Top curved text */}
-              <text fill="currentColor" fontSize="9" fontWeight="600" letterSpacing="2">
-                <textPath href="#stampTop" startOffset="50%" textAnchor="middle">
-                  AUTHENTIC • BESPOKE
-                </textPath>
-              </text>
-
-              {/* Centered logo and brand content */}
-              <g transform="translate(100 91)">
-                <g transform="translate(-39 -29) scale(0.28)">
-                  <path
-                    d="M68 130 C30 130 10 105 10 70 C10 32 35 8 68 8 C101 8 126 32 126 70 L126 130 M126 70 C126 32 151 8 184 8 C217 8 242 32 242 70 L242 130"
-                    stroke="currentColor"
-                    strokeWidth="8"
-                    strokeLinecap="round"
-                  />
-                </g>
-
-                <text
-                  x="0"
-                  y="23"
-                  textAnchor="middle"
-                  fill="currentColor"
-                  fontSize="12"
-                  fontWeight="700"
-                  letterSpacing="1.1"
-                >
-                  CELLAR MAISON
-                </text>
-              </g>
-
-              {/* Bottom curved text */}
-              <text fill="currentColor" fontSize="11" fontWeight="600" letterSpacing="1.4">
-                <textPath href="#stampBottom" startOffset="50%" textAnchor="middle">
-                  WINE CELLAR DESIGN • EST.
-                </textPath>
-              </text>
-            </svg>
-          </div>
+      
 
           {/* Decorative Grape Motif */}
           <div className="absolute bottom-12 left-52 z-10 flex h-24 w-24 items-center justify-center max-sm:hidden">
@@ -143,7 +100,7 @@ export default function Hero() {
         {heroCards.map((item) => (
           <div
             key={item.label}
-            className={`${item.style} flex min-h-[145px] flex-col justify-between rounded-xl p-5`}
+            className={`${item.style} [clip-path:polygon(24px_0,100%_0,100%_calc(100%-24px),calc(100%-24px)_100%,0_100%,0_24px)] flex min-h-[145px] flex-col justify-between rounded-xl p-5`}
           >
             <span className="text-xs font-semibold tracking-[0.16em] opacity-65">
               {item.label}
