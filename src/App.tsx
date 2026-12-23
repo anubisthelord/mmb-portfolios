@@ -16,7 +16,7 @@ export default function App() {
           <Overview />
           <section className="relative isolate">
   {/* Background overlay */}
-  <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F5FC]"  />
+  <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F1EF]"  />
 
   <Strategy />
   <Technology />
