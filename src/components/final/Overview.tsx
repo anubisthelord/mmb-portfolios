@@ -12,7 +12,7 @@ export default function Overview() {
       <div className="grid grid-cols-[7fr_5fr] items-center gap-8">
 
         {/* Project image */}
-        <div className="relative flex min-h-[490px] overflow-hidden bg-[#E9EDF5] rounded-xl pl-3 [clip-path:polygon(36px_0,100%_0,100%_100%,0_100%,0_36px)]">
+        <div className="relative flex min-h-[490px] overflow-hidden bg-[#F2F5FC] rounded-xl pl-3 [clip-path:polygon(36px_0,100%_0,100%_100%,0_100%,0_36px)]">
 
           <div className="flex shrink-0 items-center justify-center pr-2">
             <span className="whitespace-nowrap text-xl font-semibold uppercase tracking-[0.10em] text-navy [writing-mode:vertical-rl] rotate-180">
