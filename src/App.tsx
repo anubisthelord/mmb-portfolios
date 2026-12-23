@@ -1,12 +1,11 @@
-import Hero from "./components/Hero";
-import Overview from "./components/Overview";
+import Overview from "./components/final/Overview";
 
-import Strategy from "./components/Strategy";
+import Strategy from "./components/final/Strategy";
 import Results from "./components/Results";
 import ClientQuote from "./components/ClientQuote";
 import Footer from "./components/Footer";
-import ClosingImage from "./components/ClosingImage";
 import Technology from "./components/Technology";
+import Hero from "./components/final/Hero";
 
 export default function App() {
   return (
@@ -14,21 +13,18 @@ export default function App() {
       <main id="top" className="mx-auto bg-[#Fff] pt-6">
         <div className="container mx-auto">
           <Hero />
-          <div className="py-0">
-            <Overview />
-          </div>
-          {/* <StatRow />
-        <BudgetCard /> */}
+          <Overview />
+          <section className="relative isolate">
+  {/* Background overlay */}
+  <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F5FC]"  />
 
-          <Strategy />
-          {/* <CampaignStructure /> */}
-          {/* <Execution /> */}
+  <Strategy />
+  <Technology />
+  <Results />
+</section>
 
-          <Technology />
-          <Results />
           <ClientQuote />
-
-          <ClosingImage />
+       
 
         </div>
         <Footer />

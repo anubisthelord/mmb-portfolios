@@ -17,7 +17,8 @@ export default {
         navyline: "#2a3561",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
+        heading: ["Manrope", "sans-serif"],
+        body: ["Inter", "sans-serif"],
       },
     },
   },

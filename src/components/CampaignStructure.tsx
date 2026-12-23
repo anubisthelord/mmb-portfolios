@@ -20,7 +20,7 @@ export default function CampaignStructure() {
 
       <div className={`${card} flex flex-col justify-between gap-[30px] p-11 max-md:p-7`}>
         <div>
-        <span className="font-['Georgia',serif] text-lg italic text-blue font-medium">Campaign structure</span>
+          <span className="font-['Georgia',serif] text-lg italic text-blue font-medium">Campaign structure</span>
           <h2 id="structure-title" className={sectionTitle}>
             Structured campaigns. <br /> Clear performance visibility.
           </h2>
