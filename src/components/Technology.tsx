@@ -14,7 +14,7 @@ export default function Technology() {
     <section
       id="technology"
       aria-labelledby="technology-title"
-      className="relative isolate py-20  overflow-hidden  mx-16"
+      className="relative isolate py-16  overflow-hidden  mx-16"
     >
       {/* Background image */}
       {/* <div
