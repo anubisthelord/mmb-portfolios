@@ -27,16 +27,16 @@ export default function Results() {
 
     >
 
-<div className="flex justify-end">
+      <div className="flex justify-end">
         <h2
           id="strategy-title"
           className="whitespace-nowrap [clip-path:polygon(32px_0,100%_0,100%_100%,0_100%,0_50px)] rounded-tr-xl bg-navy px-6 pl-12 pt-3 text-xl uppercase tracking-[0.10em] text-[#d6f55f]"
         >
-         THE CAMPAIGN RESULTS
+          THE CAMPAIGN RESULTS
         </h2>
       </div>
 
-     
+
       <section className={` bg-navy p-5 text-white rounded-2xl rounded-tr-none`}>
         {/* Section heading */}
         <div className="mb-[34px] grid grid-cols-2 items-end gap-10 max-lg:grid-cols-1">
@@ -84,38 +84,50 @@ export default function Results() {
         {/* Performance tables */}
 
         <GoogleAdsTables />
-       
+
 
         {/* Performance insights */}
-        <div className="mt-3.5 grid grid-cols-2 gap-3.5 max-lg:grid-cols-1">
-          <article className={`bg-lime p-[26px] text-ink  ${diamondCut}`}>
-            <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
-              7.87%
-            </strong>
+        <div className=" grid grid-cols-2 gap-3 max-lg:grid-cols-1">
+          <article className={`bg-lime p-5 flex items-center gap-8 text-ink ${diamondCut}`}>
+            <div className="shrink-0">
+              <strong className="block text-4xl font-semibold leading-none tracking-[-0.04em]">
+                7.87%
+              </strong>
+            </div>
 
-            <h4 className="mb-1.5 text-[15px] font-semibold">
-              Search engagement
-            </h4>
+            <div className="h-16 w-px shrink-0 bg-ink/30" />
 
-            <p className="text-sm leading-[1.65] text-body">
-              The Search campaign delivered a 7.87% CTR and generated 65
-              conversions from 387 clicks.
-            </p>
+            <div className="flex-1">
+              <h4 className="mb-2 text-lg font-semibold">
+                Search engagement
+              </h4>
+
+              <p className="leading-[1.65] text-body">
+                The Search campaign delivered a 7.87% CTR and generated 65
+                conversions from 387 clicks.
+              </p>
+            </div>
           </article>
 
-          <article className={`bg-white p-[26px] text-ink ${diamondCut}`}>
-            <strong className="mb-3 block text-4xl font-semibold leading-none tracking-[-0.04em]">
-              11,088
-            </strong>
+          <article className={`bg-white p-5 flex items-center gap-8 text-ink ${diamondCut}`}>
+            <div className="shrink-0">
+              <strong className="block text-4xl font-semibold leading-none tracking-[-0.04em]">
+                11,088
+              </strong>
+            </div>
 
-            <h4 className="mb-1.5 text-[15px] font-semibold">
-              Broader campaign reach
-            </h4>
+            <div className="h-16 w-px shrink-0 bg-ink/20" />
 
-            <p className="text-sm leading-[1.65] text-body">
-              Performance Max contributed 11,088 impressions and 50 additional
-              conversions.
-            </p>
+            <div className="flex-1">
+              <h4 className="mb-2 text-lg font-semibold">
+                Broader campaign reach
+              </h4>
+
+              <p className="leading-[1.65] text-body">
+                Performance Max contributed 11,088 impressions and 50 additional
+                conversions.
+              </p>
+            </div>
           </article>
         </div>
       </section>
