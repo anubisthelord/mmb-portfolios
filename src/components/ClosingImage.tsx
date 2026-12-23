@@ -76,7 +76,7 @@ export default function ClosingImage() {
         </h2>
 
         <div className="flex w-fit items-center justify-center  bg-gray-100 px-8 py-3 [clip-path:polygon(16px_0,100%_0,100%_calc(100%-16px),calc(100%-16px)_100%,0_100%,0_16px)]">
-          <span className="whitespace-nowrap text-2xl font-semibold uppercase tracking-tight text-gray-400">
+          <span className="whitespace-nowrap text-xl font-semibold uppercase tracking-tight text-gray-400">
           THE GALLERY
           </span>
         </div>
