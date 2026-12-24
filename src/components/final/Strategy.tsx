@@ -177,75 +177,75 @@ export default function Strategy() {
       </div>
 
       {/* Ladder layout */}
-     
-<div className="relative overflow-hidden rounded-xl rounded-tr-none bg-[#101629]">
-  <div className="grid grid-cols-4 grid-rows-2 gap-2 p-3">
-    {/* Row 1 - Intro (unchanged) */}
-    <div className="col-span-2">
-      <StrategyIntro />
-    </div>
 
-    {/* Row 1 - Search Advertising */}
-    <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
-      <div className="min-w-0 overflow-hidden pr-3">
-        <StrategyContent item={search} index={0} />
-      </div>
+      <div className="relative overflow-hidden rounded-xl rounded-tr-none bg-[#101629]">
+        <div className="grid grid-cols-4 grid-rows-2 gap-2 p-3">
+          {/* Row 1 - Intro (unchanged) */}
+          <div className="col-span-2">
+            <StrategyIntro />
+          </div>
 
-      <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
-        <StrategyImage item={search} />
-      </div>
+          {/* Row 1 - Search Advertising */}
+          <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
+            <div className="min-w-0 overflow-hidden pr-3">
+              <StrategyContent item={search} index={0} />
+            </div>
 
-      <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
-        {Array.from({ length: 20 }).map((_, index) => (
-          <span
-            key={index}
-            className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
-          />
-        ))}
-      </div>
-    </div>
+            <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
+              <StrategyImage item={search} />
+            </div>
 
-    {/* Row 2 - Performance Max */}
-    <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
-      <div className="min-w-0 overflow-hidden pr-3">
-        <StrategyImage item={performanceMax} />
-      </div>
+            <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
+              {Array.from({ length: 20 }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
+                />
+              ))}
+            </div>
+          </div>
 
-      <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
-        <StrategyContent item={performanceMax} index={1} />
-      </div>
+          {/* Row 2 - Performance Max */}
+          <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
+            <div className="min-w-0 overflow-hidden pr-3">
+              <StrategyImage item={performanceMax} />
+            </div>
 
-      <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
-        {Array.from({ length: 20 }).map((_, index) => (
-          <span
-            key={index}
-            className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
-          />
-        ))}
-      </div>
-    </div>
+            <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
+              <StrategyContent item={performanceMax} index={1} />
+            </div>
 
-    {/* Row 2 - Performance Monitoring */}
-    <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
-      <div className="min-w-0 overflow-hidden pr-3">
-        <StrategyImage item={monitoring} />
-      </div>
+            <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
+              {Array.from({ length: 20 }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
+                />
+              ))}
+            </div>
+          </div>
 
-      <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
-        <StrategyContent item={monitoring} index={2} />
-      </div>
+          {/* Row 2 - Performance Monitoring */}
+          <div className="relative col-span-2 grid h-full grid-cols-2 gap-0 overflow-hidden rounded-md border border-dashed border-gray-600 p-1.5">
+            <div className="min-w-0 overflow-hidden pr-3">
+              <StrategyImage item={monitoring} />
+            </div>
 
-      <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
-        {Array.from({ length: 20 }).map((_, index) => (
-          <span
-            key={index}
-            className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
-          />
-        ))}
+            <div className="min-w-0 overflow-hidden border-l border-gray-600/50 pl-3">
+              <StrategyContent item={monitoring} index={2} />
+            </div>
+
+            <div className="pointer-events-none absolute inset-y-2 left-1/2 z-20 flex -translate-x-1/2 flex-col justify-around">
+              {Array.from({ length: 20 }).map((_, index) => (
+                <span
+                  key={index}
+                  className="h-2 w-3 rounded-t-full border-2 border-b-0 border-gray-800 bg-[#101629]"
+                />
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</div>
 
     </section>
   );

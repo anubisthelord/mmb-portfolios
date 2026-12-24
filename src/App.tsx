@@ -1,11 +1,10 @@
 import Overview from "./components/final/Overview";
-
 import Strategy from "./components/final/Strategy";
-import Results from "./components/Results";
-import ClientQuote from "./components/ClientQuote";
-import Footer from "./components/Footer";
-import Technology from "./components/Technology";
 import Hero from "./components/final/Hero";
+import ClientQuote from "./components/final/ClientQuote";
+import Footer from "./components/final/Footer";
+import Results from "./components/final/Results";
+import Technology from "./components/final/Technology";
 
 export default function App() {
   return (
@@ -17,15 +16,11 @@ export default function App() {
           <section className="relative isolate">
             {/* Background overlay */}
             <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F5FC]" />
-
             <Strategy />
             <Technology />
             <Results />
           </section>
-
           <ClientQuote />
-
-
         </div>
         <Footer />
       </main>

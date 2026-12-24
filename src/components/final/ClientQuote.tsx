@@ -56,7 +56,7 @@ export default function ClientQuote() {
         {/* Image panel */}
         <div className="relative col-span-4 min-h-[380px] overflow-hidden border-l-[6px] border-[#d6f55f]">
           <img
-            src="https://www.cellarmaison.co.nz/wp-content/uploads/2025/11/6749298eecb3275d2be486c3_6749291d115913dcaede6ae7_1K9A5998-1.avif"
+            src="clientfeedback.png"
             alt="Cellar Maison bespoke wine cellar"
             loading="lazy"
             decoding="async"

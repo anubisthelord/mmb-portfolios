@@ -22,7 +22,7 @@ export default function Overview() {
 
           <div className="relative min-w-0 flex-1 overflow-hidden m-2 ml-0 rounded-2xl">
             <img
-              src="https://www.cellarmaison.co.nz/wp-content/uploads/2026/04/blog-98463.jpg"
+              src="overviewimage.png"
               alt="Bespoke wine cellar interior by Cellar Maison"
               loading="lazy"
               decoding="async"

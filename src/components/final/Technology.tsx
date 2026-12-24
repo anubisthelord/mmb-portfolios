@@ -1,5 +1,5 @@
+import { sectionTitle } from "../../ui";
 
-import { sectionTitle } from "../ui";
 
 const technologyItems = [
   { function: "Paid Advertising", tool: "Google Ads" },
@@ -16,18 +16,7 @@ export default function Technology() {
       aria-labelledby="technology-title"
       className="relative isolate py-16  overflow-hidden  mx-16"
     >
-      {/* Background image */}
-      {/* <div
-        className="absolute inset-0 -z-20 bg-cover bg-center"
-        style={{
-          backgroundImage: "url('https://www.cellarmaison.co.nz/wp-content/uploads/2026/04/blog-98463.jpg')",
-        }}
-      /> */}
-
-      {/* Background overlay */}
-      {/* <div className="absolute bg-[#0032] inset-0 -z-10 " /> */}
-
-      {/* Decorative background tint */}
+     
 
       <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-stretch  px-0">
 
@@ -82,39 +71,39 @@ export default function Technology() {
           </div>
         </div>
         {/* Image collage */}
-        <div className="relative  col-span-6 grid min-h-[480px] grid-cols-[1.35fr_0.85fr] gap-3 overflow-hidden rounded-xl rounded-l-none bg-white p-3 pl-0 ">
-          <div className="relative min-h-0 overflow-hidden rounded-lg">
-            <img
-              src="https://www.cellarmaison.co.nz/wp-content/uploads/2026/04/blog-98463.jpg"
-              alt="Cellar Maison bespoke wine cellar interior"
-              loading="lazy"
-              decoding="async"
-              className="absolute inset-0 h-full w-full object-cover"
-            />
-          </div>
+        <div className="relative col-span-6 grid min-h-[480px] grid-cols-[1.35fr_0.85fr] gap-3 overflow-hidden rounded-xl rounded-l-none bg-white p-3 pl-0">
+  <div className="relative min-h-0 overflow-hidden rounded-lg">
+    <img
+      src="/statergyoverview (1).png"
+      alt="Cellar Maison wine cellar interior"
+      loading="lazy"
+      decoding="async"
+      className="absolute inset-0 h-full w-full object-cover"
+    />
+  </div>
 
-          <div className="grid min-h-0 grid-rows-2 gap-3">
-            <div className="relative overflow-hidden rounded-lg">
-              <img
-                src="https://www.cellarmaison.co.nz/wp-content/uploads/2025/11/6749298eecb3275d2be486c3_6749291d115913dcaede6ae7_1K9A5998-1.avif"
-                alt="Cellar Maison bespoke under-stairs wine wall"
-                loading="lazy"
-                decoding="async"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-            </div>
+  <div className="grid min-h-0 grid-rows-2 gap-3">
+    <div className="relative overflow-hidden rounded-lg">
+      <img
+        src="/statergyoverview (2).png"
+        alt="Cellar Maison wine storage"
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+    </div>
 
-            <div className="relative overflow-hidden rounded-lg">
-              <img
-                src="https://www.cellarmaison.co.nz/wp-content/uploads/2025/11/6749298eecb3275d2be486cf_6749292e80796c895a90a394_1K9A6011.avif"
-                alt="Cellar Maison custom wine storage installation"
-                loading="lazy"
-                decoding="async"
-                className="absolute inset-0 h-full w-full object-cover"
-              />
-            </div>
-          </div>
-        </div>
+    <div className="relative overflow-hidden rounded-lg">
+      <img
+        src="/statergyoverview (3).png"
+        alt="Cellar Maison bespoke wine cellar"
+        loading="lazy"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
+    </div>
+  </div>
+</div>
 
 
       </div>
