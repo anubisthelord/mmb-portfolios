@@ -15,16 +15,16 @@ export default function App() {
           <Hero />
           <Overview />
           <section className="relative isolate">
-  {/* Background overlay */}
-  <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F1EF]"  />
+            {/* Background overlay */}
+            <div className="absolute inset-x-0 top-1/2 -z-10 my-auto h-[80%] mx-12 -translate-y-1/2 bg-[#F2F5FC]" />
 
-  <Strategy />
-  <Technology />
-  <Results />
-</section>
+            <Strategy />
+            <Technology />
+            <Results />
+          </section>
 
           <ClientQuote />
-       
+
 
         </div>
         <Footer />

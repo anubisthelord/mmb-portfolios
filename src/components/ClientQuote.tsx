@@ -1,5 +1,3 @@
-import { UserRound } from "lucide-react";
-
 export default function ClientQuote() {
   return (
     <section
@@ -7,11 +5,11 @@ export default function ClientQuote() {
       className="relative isolate  my-16  overflow-hidden bg-cover bg-center py-32 rounded-2xl"
       style={{
         backgroundImage:
-          "url('/pexels-dada-_design-240566386-12277012.jpg')",
+          "url('/feebackbanner.jpg')",
       }}
     >
       {/* Background overlay */}
-      {/* <div className="absolute inset-0 -z-10 bg-[#101629]/65" /> */}
+      <div className="absolute inset-0 -z-10 bg-[#fff]/08" />
 
       <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-stretch  border-8">
         {/* Quote panel */}
@@ -41,9 +39,7 @@ export default function ClientQuote() {
           </div>
 
           <figcaption className="mt-10 flex items-center gap-4 border-t border-[#dce2ed] pt-5">
-            <span className="flex h-11 w-11 items-center justify-center bg-[#E9EDFA] text-[#3B3FF0]">
-              <UserRound size={21} strokeWidth={1.8} />
-            </span>
+           
 
             <div>
               <p className="mt-1 text-xs uppercase tracking-[0.12em] text-[#8791a5]">
