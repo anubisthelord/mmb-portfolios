@@ -82,22 +82,23 @@ function ReusableTable<T extends Record<string, unknown>>({
 
                             <tbody>
                                 {data.map((row, rowIndex) => (
-                                    <tr
-                                        key={rowIndex}
-                                        className="border-b border-[#E8EAF0] last:border-b-0 transition-colors duration-200 hover:bg-[#F8F9FC]"
-                                    >
-                                        {columns.map((column, columnIndex) => (
-                                            <td
-                                                key={`${String(column)}-${columnIndex}`}
-                                                className={`px-5 py-2 align-top leading-relaxed ${columnIndex === 0
-                                                        ? "font-semibold text-[#272D57]"
-                                                        : "text-[#475569]"
-                                                    }`}
-                                            >
-                                                {String(row[column] ?? "")}
-                                            </td>
-                                        ))}
-                                    </tr>
+                                  <tr
+                                  key={rowIndex}
+                                  className="border-b border-dashed border-[#E8EAF0] last:border-b-0 transition-colors duration-200 hover:bg-[#F8F9FC]"
+                              >
+                                  {columns.map((column, columnIndex) => (
+                                      <td
+                                          key={`${String(column)}-${columnIndex}`}
+                                          className={`border-r border-dashed border-[#E8EAF0] px-5 py-2 align-top leading-relaxed last:border-r-0 ${
+                                            columnIndex === 0
+                                                ? "font-semibold text-[#272D57]"
+                                                : "text-[#475569]"
+                                        }`}
+                                      >
+                                          {String(row[column] ?? "")}
+                                      </td>
+                                  ))}
+                              </tr>
                                 ))}
 
                                 {data.length === 0 && (
