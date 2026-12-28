@@ -1,4 +1,3 @@
-import React from "react";
 
 interface ReusableTableProps<T extends Record<string, unknown>> {
     data: T[];
