@@ -72,7 +72,7 @@ function ReusableTable<T extends Record<string, unknown>>({
                                     {columns.map((column, index) => (
                                         <th
                                             key={`${String(column)}-${index}`}
-                                            className="bg-gradient-to-b from-[#E8EAF032] to-white px-5 py-3 font-semibold uppercase text-[#d53333]"
+                                            className="bg-gradient-to-b from-[#E8EAF032] to-white px-5 py-2 font-semibold uppercase text-[#d53333]"
                                         >
                                             {headers[column] ?? String(column)}
                                         </th>
@@ -89,7 +89,7 @@ function ReusableTable<T extends Record<string, unknown>>({
                                         {columns.map((column, columnIndex) => (
                                             <td
                                                 key={`${String(column)}-${columnIndex}`}
-                                                className={`px-5 py-3 align-top leading-relaxed ${columnIndex === 0
+                                                className={`px-5 py-2 align-top leading-relaxed ${columnIndex === 0
                                                         ? "font-semibold text-[#272D57]"
                                                         : "text-[#475569]"
                                                     }`}
