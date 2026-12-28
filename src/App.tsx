@@ -1,7 +1,10 @@
 import BrandIdentitySection from "./components/case-study/BrandIdentitySection";
 import CaseStudyCard from "./components/case-study/CaseStudyCard";
 import CtaBanner from "./components/case-study/CtaBanner";
+import FramerSitesSection from "./components/case-study/FramerSitesSection";
 import OurStrategicApproachSection from "./components/case-study/OurStrategicApproachSection";
+import ReusableTable from "./components/case-study/ReusableTable";
+import SteelBackgroundSection from "./components/case-study/SteelBackgroundSection";
 import VisualStorySection from "./components/case-study/VisualStorySection";
 
 
@@ -9,6 +12,89 @@ import VisualStorySection from "./components/case-study/VisualStorySection";
 function CellarMissionCaseStudy() {
     return (
         <div className="bg-white min-h-screen">
+<SteelBackgroundSection />
+
+
+<section className="w-full container mx-auto py-32 grid grid-cols-2 gap-5">
+<ReusableTable
+  heading={"Ad Group Performance"}
+//   description="The Search campaign was further organized into two active ad groups: W Cellar Design and Cellar."
+    headers={{
+        metric: "Metric",
+        wCellarDesign: "W Cellar Design",
+        cellar: "Cellar",
+    }}
+    data={[
+        {
+            metric: "Impressions",
+            wCellarDesign: "3,859",
+            cellar: "1,059",
+        },
+        {
+            metric: "Clicks",
+            wCellarDesign: "307",
+            cellar: "80",
+        },
+        {
+            metric: "CTR",
+            wCellarDesign: "7.96%",
+            cellar: "7.55%",
+        },
+        {
+            metric: "Conversions",
+            wCellarDesign: "51",
+            cellar: "14",
+        },
+        {
+            metric: "Average CPC",
+            wCellarDesign: "£0.61",
+            cellar: "£0.58",
+        },
+    ]}
+    minWidth="600px"
+/>
+
+<ReusableTable
+  heading={"Ad Group Performance"}
+//   description="The Search campaign was further organized into two active ad groups: W Cellar Design and Cellar."
+    headers={{
+        metric: "Metric",
+        wCellarDesign: "W Cellar Design",
+        cellar: "Cellar",
+    }}
+    data={[
+        {
+            metric: "Impressions",
+            wCellarDesign: "3,859",
+            cellar: "1,059",
+        },
+        {
+            metric: "Clicks",
+            wCellarDesign: "307",
+            cellar: "80",
+        },
+        {
+            metric: "CTR",
+            wCellarDesign: "7.96%",
+            cellar: "7.55%",
+        },
+        {
+            metric: "Conversions",
+            wCellarDesign: "51",
+            cellar: "14",
+        },
+        {
+            metric: "Average CPC",
+            wCellarDesign: "£0.61",
+            cellar: "£0.58",
+        },
+    ]}
+    minWidth="600px"
+/>
+</section>
+
+
+<FramerSitesSection />
 
             <OurStrategicApproachSection />
 

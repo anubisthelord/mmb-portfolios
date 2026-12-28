@@ -3,11 +3,14 @@ import BrandIdentitySection from "../components/case-study/BrandIdentitySection"
 import CaseStudyCard from "../components/case-study/CaseStudyCard";
 import CtaBanner from "../components/case-study/CtaBanner";
 import OurStrategicApproachSection from "../components/case-study/OurStrategicApproachSection";
+import SteelBackgroundSection from "../components/case-study/SteelBackgroundSection";
 import VisualStorySection from "../components/case-study/VisualStorySection";
 
 function CellarMissionCaseStudy() {
     return (
         <div className="bg-white min-h-screen">
+
+<SteelBackgroundSection />
 
             <OurStrategicApproachSection />
 
@@ -20,6 +23,8 @@ function CellarMissionCaseStudy() {
                 videoSrc="/demovideo.mp4"
                 poster="/MainStreetThumbnail.png"
             />
+
+          
 
             <CtaBanner />
 
