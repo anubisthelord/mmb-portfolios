@@ -18,6 +18,7 @@ function CellarMissionCaseStudy() {
 <section className="w-full container mx-auto py-32 grid grid-cols-2 gap-5">
 <ReusableTable
   heading={"Ad Group Performance"}
+  headingPosition="left"
 //   description="The Search campaign was further organized into two active ad groups: W Cellar Design and Cellar."
     headers={{
         metric: "Metric",
@@ -56,6 +57,7 @@ function CellarMissionCaseStudy() {
 
 <ReusableTable
   heading={"Ad Group Performance"}
+  headingPosition="right"
 //   description="The Search campaign was further organized into two active ad groups: W Cellar Design and Cellar."
     headers={{
         metric: "Metric",

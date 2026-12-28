@@ -1,4 +1,4 @@
-
+import React from "react";
 
 interface ReusableTableProps<T extends Record<string, unknown>> {
     data: T[];
@@ -6,7 +6,8 @@ interface ReusableTableProps<T extends Record<string, unknown>> {
     className?: string;
     minWidth?: string;
     headers?: Partial<Record<keyof T, string>>;
-    description?:string;
+    description?: string;
+    headingPosition?: "center" | "left" | "right";
 }
 
 function ReusableTable<T extends Record<string, unknown>>({
@@ -16,33 +17,46 @@ function ReusableTable<T extends Record<string, unknown>>({
     className = "",
     minWidth = "600px",
     headers = {},
+    headingPosition = "center",
 }: ReusableTableProps<T>) {
     const columns = data.length > 0
         ? Object.keys(data[0]) as (keyof T)[]
         : [];
 
+    const headingWrapperStyles = {
+        center: "mx-auto px-2 [clip-path:polygon(20px_0,calc(100%_-_20px)_0,100%_100%,0_100%)]",
+        left: "mr-auto pr-2 [clip-path:polygon(0_0,calc(98%_-_20px)_0,100%_100%,0_100%)]",
+        right: "ml-auto [clip-path:polygon(20px_0,100%_0,100%_98%,0_100%)]",
+    };
+
+    const headingTextStyles = {
+        center: "px-8 px-2 [clip-path:polygon(20px_0,calc(100%_-_20px)_0,100%_100%,0_100%)]",
+        left: "pl-2 pr-8   [clip-path:polygon(0_0,calc(100%_-_20px)_0,100%_100%,0_100%)]",
+        right: "pr-2 pl-8 [clip-path:polygon(20px_0,100%_0,100%_100%,0_100%)]",
+    };
+
     return (
         <div className="w-full">
 
             {/* Optional Heading */}
-          {/* Optional Heading */}
-{heading && (
-   <div
-   className={`max-w-full [clip-path:polygon(0_0,calc(100%_-_24px)_0,100%_100%,0_100%)] rounded-t-xl bg-[radial-gradient(circle,#E8EAF0_1.2px,transparent_1.9px)] [background-size:5px_5px] p-2.5  pb-0 ${
-       description ? "w-full" : "w-fit"
-   }`}
->
-        <h2 className="whitespace-pre-line [clip-path:polygon(0_0,calc(100%_-_20px)_0,100%_100%,0_100%)] pr-8  px-5 py-2 bg-white text-xl font-semibold leading-[1.2] tracking-tight text-[#272D57]">
-            {heading}
-        </h2>
+            {heading && (
+                <div
+                    className={`max-w-full rounded-t-xl bg-[radial-gradient(circle,#E8EAF0_1.2px,transparent_1.9px)] [background-size:5px_5px] p-2.5 pb-0 ${description ? "w-full" : "w-fit"
+                        } ${headingWrapperStyles[headingPosition]}`}
+                >
+                    <h2
+                        className={`whitespace-pre-line  py-2 text-center bg-white text-xl font-semibold leading-[1.2] tracking-tight text-[#272D57] ${headingTextStyles[headingPosition]}`}
+                    >
+                        {heading}
+                    </h2>
 
-        {description && (
-            <p className=" text-base leading-relaxed text-[#64748B]">
-                {description}
-            </p>
-        )}
-    </div>
-)}
+                    {description && (
+                        <p className="text-base leading-relaxed text-[#64748B]">
+                            {description}
+                        </p>
+                    )}
+                </div>
+            )}
 
             {/* Table Wrapper */}
             <section
@@ -54,7 +68,6 @@ function ReusableTable<T extends Record<string, unknown>>({
                             className="w-full border-collapse text-left"
                             style={{ minWidth }}
                         >
-                            {/* Table Header */}
                             <thead>
                                 <tr className="border-b border-[#E8EAF0]">
                                     {columns.map((column, index) => (
@@ -68,7 +81,6 @@ function ReusableTable<T extends Record<string, unknown>>({
                                 </tr>
                             </thead>
 
-                            {/* Table Body */}
                             <tbody>
                                 {data.map((row, rowIndex) => (
                                     <tr
@@ -78,11 +90,10 @@ function ReusableTable<T extends Record<string, unknown>>({
                                         {columns.map((column, columnIndex) => (
                                             <td
                                                 key={`${String(column)}-${columnIndex}`}
-                                                className={`px-5 py-3 align-top leading-relaxed ${
-                                                    columnIndex === 0
+                                                className={`px-5 py-3 align-top leading-relaxed ${columnIndex === 0
                                                         ? "font-semibold text-[#272D57]"
                                                         : "text-[#475569]"
-                                                }`}
+                                                    }`}
                                             >
                                                 {String(row[column] ?? "")}
                                             </td>
@@ -90,7 +101,6 @@ function ReusableTable<T extends Record<string, unknown>>({
                                     </tr>
                                 ))}
 
-                                {/* Empty State */}
                                 {data.length === 0 && (
                                     <tr>
                                         <td
